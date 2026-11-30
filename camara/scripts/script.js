@@ -22,8 +22,6 @@ if (btnHamb) {
     })
 }
 
-
-
 async function main() {    
     const membros = await buscarMembros();    
     criarCards(membros);    
