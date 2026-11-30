@@ -311,8 +311,6 @@ if (resultados) {
 
 /* PAGINA SOBRE ----------------------------------------------------------------- */
 
-
-
 /* obtem a div container dos cards */
 const pontosTuristicos = document.querySelector("#pontos-turisticos");
 
@@ -327,13 +325,15 @@ function criarCardsTuristicos(locais) {
         containerCard.appendChild(tituloFoto);
 
         // cria elemento da foto, define suas settings e insere no container
+        const figura = document.createElement('figure');
         const foto = document.createElement('img');
         foto.src = card.link_foto;
         foto.alt = card.nome;
         foto.width = 300;
         foto.height = 200;
         foto.loading = 'lazy';
-        containerCard.appendChild(foto);
+        figura.appendChild(foto);
+        containerCard.appendChild(figura);
 
         // cria elemento descrição, define seu texto e insere no container
         const descricao = document.createElement('p');
@@ -349,6 +349,11 @@ function criarCardsTuristicos(locais) {
         const custo = document.createElement('p');
         custo.innerHTML = `Custo: ${card.custo}`;
         containerCard.appendChild(custo)
+
+        // cria o botao define seu valor e insere no container
+        const botao = document.createElement('button');
+        botao.textContent = 'Saiba mais';      
+        containerCard.appendChild(botao);
 
         // adiciona o card completo na div container dos cards
         pontosTuristicos.appendChild(containerCard);
