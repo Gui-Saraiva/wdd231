@@ -117,8 +117,8 @@ nav a {
 
 nav a.pagina-atual {
     background-color: var(--verde-padrao);
-    color: var(--amarelo-padrao);
-    font-weight: 700;
+    color: white;
+    font-weight: 700;    
 }
 
 nav a:hover {
