@@ -1,3 +1,6 @@
+import {locais} from "../dados/locais.mjs"
+console.log(locais)
+
 const btnHamb = document.querySelector("#ham-btn");
 const btnGrid = document.querySelector(".btn-grade");
 const btnLista = document.querySelector(".btn-lista");
@@ -304,6 +307,74 @@ if (resultados) {
         <p> Nível: <span>${info.get('nivel')}</span> <p>
         <p> Data e Hora: <span>${info.get('data-hora')}</span> </p>
     `
+}
+
+/* PAGINA SOBRE ----------------------------------------------------------------- */
+
+
+
+/* obtem a div container dos cards */
+const pontosTuristicos = document.querySelector("#pontos-turisticos");
+
+function criarCardsTuristicos(locais) {
+    locais.forEach(card => {
+        // cria container do card
+        const containerCard = document.createElement('div');
+
+        // cria elemento do titulo, define seu texto e insere no container
+        const tituloFoto = document.createElement('h2');
+        tituloFoto.innerHTML = card.nome;
+        containerCard.appendChild(tituloFoto);
+
+        // cria elemento da foto, define suas settings e insere no container
+        const foto = document.createElement('img');
+        foto.src = card.link_foto;
+        foto.alt = card.nome;
+        foto.width = 300;
+        foto.height = 200;
+        foto.loading = 'lazy';
+        containerCard.appendChild(foto);
+
+        // cria elemento descrição, define seu texto e insere no container
+        const descricao = document.createElement('p');
+        descricao.innerHTML = card.descricao;
+        containerCard.appendChild(descricao);
+
+        // cria elemento endereço, define seu texto e insere no container
+        const endereco = document.createElement('p');
+        endereco.innerHTML = `Endereço: ${card.endereco}`;
+        containerCard.appendChild(endereco);
+
+        // cria elemento do custo, define seu valor e insere no container
+        const custo = document.createElement('p');
+        custo.innerHTML = `Custo: ${card.custo}`;
+        containerCard.appendChild(custo)
+
+        // adiciona o card completo na div container dos cards
+        pontosTuristicos.appendChild(containerCard);
+    })
+}
+
+if (pontosTuristicos) {
+    criarCardsTuristicos(locais);
+
+    /* data no local storage */
+    const dataVisita = localStorage.getItem('dataVisita');
+    let visitaAtual = new Date();
+
+    if (dataVisita == null) {
+        alert("Boas-vindas! Entre em contato conosco caso tenha alguma dúvida.");
+
+    } else if ((visitaAtual.getTime() - new Date(dataVisita).getTime()) < 86400000) { // subtrai a visita atual pela data da ultima visita em milisegundos para comparar com 1 dia
+        alert("Já voltou? Que legal!");
+
+    } else {
+        // const dias subtrai os valores dos segundos das visitas e divide pelos segundos de um dia, depois arredonda para um numero inteiro, dando o numero de dias passados
+        const dias = Math.floor((visitaAtual.getTime() - new Date(dataVisita).getTime()) / 86400000);
+        alert(`Seu último acesso foi há ${dias} dias.`);
+    }
+
+    localStorage.setItem('dataVisita', visitaAtual);
 }
 
 /* FOOTER ----------------------------------------------------------------------- */
