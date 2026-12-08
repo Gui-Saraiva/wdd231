@@ -1,21 +1,21 @@
 {
     "servicos": [
         {
-            "urlFoto": "imagens/carros-a.webp",            
+            "urlFoto": "imagens/carro-a.webp",            
             "legenda": "adesivo recorte eletrônico",
             "alt": "carro com adesivo da coca-cola",
             "cliente": "Márcio",
             "material": "Adesivo Plotado"
         },
         {
-            "urlFoto": "imagens/carros-b.webp",
+            "urlFoto": "imagens/carro-b.webp",
             "legenda": "envelopamento do teto",
             "alt": "carro com teto envelopado",
             "cliente": "João",
             "material": "Adesivo Impresso"
         },
         {
-            "urlFoto": "imagens/carros-c.webp",
+            "urlFoto": "imagens/carro-c.webp",
             "legenda": "envelopamento parcial",
             "alt": "carro com lateral adesivada",
             "cliente": "Restaurante Point",
