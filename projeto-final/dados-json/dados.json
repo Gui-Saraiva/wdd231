@@ -1,0 +1,151 @@
+{
+    "servicos": [
+        {
+            "urlFoto": "imagens/carros-a.webp",            
+            "legenda": "adesivo recorte eletrônico",
+            "alt": "carro com adesivo da coca-cola",
+            "cliente": "Márcio",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/carros-b.webp",
+            "legenda": "envelopamento do teto",
+            "alt": "carro com teto envelopado",
+            "cliente": "João",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/carros-c.webp",
+            "legenda": "envelopamento parcial",
+            "alt": "carro com lateral adesivada",
+            "cliente": "Restaurante Point",
+            "material": "Adesivo Impresso e Plotado"
+        },
+        {
+            "urlFoto": "imagens/papel-parede-a.webp",
+            "legenda": "papel de parede infantil em faixa",
+            "alt": "parede adesivada",
+            "cliente": "Maria",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/papel-parede-b.webp",
+            "legenda": "papel de parede para escola",
+            "alt": "parede adesivada",
+            "cliente": "Escola Lincoln",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/papel-parede-c.webp",
+            "legenda": "papel de parede avengers",
+            "alt": "parede adesivada",
+            "cliente": "Henrique",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/geladeira-a.webp",
+            "legenda": "geladeira adesivo prata",
+            "alt": "geladeira envelopada",
+            "cliente": "Joana",
+            "material": "Adesivo Prata"
+        },
+        {
+            "urlFoto": "imagens/geladeira-b.webp",
+            "legenda": "geladeira impressão digital",
+            "alt": "geladeira envelopada",
+            "cliente": "Augusta",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/geladeira-c.webp",
+            "legenda": "geladeira adesivo preto fosco",
+            "alt": "geladeira envelopada",
+            "cliente": "Roberto",
+            "material": "Adesivo Preto Fosco"
+        },
+        {
+            "urlFoto": "imagens/vitrine-a.webp",
+            "legenda": "vitrine",
+            "alt": "vitrine adesivada",
+            "cliente": "Loja Promel",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/vitrine-b.webp",
+            "legenda": "vitrine",
+            "alt": "vitrine adesivada",
+            "cliente": "Auto Escola Prisma",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/vitrine-c.webp",
+            "legenda": "vitrine impressão digital",
+            "alt": "vitrine adesivada",
+            "cliente": "Clínica Safe Fisioterapia",
+            "material": "Adesivo Microperfurado Impresso"
+        },
+        {
+            "urlFoto": "imagens/mesa-a.webp",
+            "legenda": "mesa adesivo preto e madeira",
+            "alt": "mesa envelopada",
+            "cliente": "Yara",
+            "material": "Adesivo Linha Decor"
+        },
+        {
+            "urlFoto": "imagens/mesa-b.webp",
+            "legenda": "mesa adesivo madeira",
+            "alt": "mesa envelopada",
+            "cliente": "Katlyn",
+            "material": "Adesivo Linha Decor"
+        },
+        {
+            "urlFoto": "imagens/mesa-c.webp",
+            "legenda": "balcão adesivo preto fosco",
+            "alt": "hack envelopado",
+            "cliente": "Marcos",
+            "material": "Adesivo Preto Fosco"
+        },
+        {
+            "urlFoto": "imagens/placa-a.webp",
+            "legenda": "banner recorte eletrônico",
+            "alt": "banner vende-se",
+            "cliente": "Ricardo",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/placa-b.webp",
+            "legenda": "placas pvc recorte eletrônico",
+            "alt": "placa motoboy pizzaria",
+            "cliente": "Art Pizza",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/placa-c.webp",
+            "legenda": "adesivos recorte eletrônico",
+            "alt": "adesivos vende-se",
+            "cliente": "Imobiliária Tânia Moreira",
+            "material": "Adesivo Plotado"
+        },
+        {
+            "urlFoto": "imagens/fachada-a.webp",
+            "legenda": "adesivação vitrine e fachada",
+            "alt": "fachada adesivada",
+            "cliente": "Avicultura Pixoxó",
+            "material": "Adesivo Impresso e Plotado"
+        },
+        {
+            "urlFoto": "imagens/fachada-b.webp",
+            "legenda": "fachada em impressão digital",
+            "alt": "fachada adesivada",
+            "cliente": "Boutique Sempre Chique",
+            "material": "Adesivo Impresso"
+        },
+        {
+            "urlFoto": "imagens/fachada-c.webp",
+            "legenda": "fachada completa",
+            "alt": "fachada adesivada",
+            "cliente": "Loja Baby Kids",
+            "material": "Adesivo Plotado"
+        }
+    ]
+}

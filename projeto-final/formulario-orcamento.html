@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comunicação visual em geral. Decoração e propaganda totalmente personalizada. Envelopamento de móveis, geladeiras, papéis de parede, placas, faixas, banners, adesivos. Material gráfico em geral, panfletos, cartões de visita, recibos, receituários">
+    <meta name="author" content="Guilherme Fagundes Saraiva">
+    <title>Gui Design Studio - Orçamento</title>
+    <link rel="stylesheet" href="estilos/gui-design-orcamento.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="scripts/guidesign.js" defer></script>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>        
+        <img src="imagens/logo.svg" alt="logotipo GuiDesign">
+        <button id="hamb" aria-label="abrir menu" aria-expanded="false"></button>   
+        
+        <nav class="nav-desktop">
+            <a href="index.html">Home</a>
+            <a href="#">######</a>
+            <a href="servicos.html">Serviços</a>            
+            <a href="formulario-orcamento.html" class="wayfinding">Orçamento</a>
+            <a href="#">######</a>
+            <a href="#">######</a>            
+        </nav>
+        
+        <div class="clube-desktop">
+            <div class="presente">
+                <img src="imagens/icon-presente.png" alt="imagem presente">
+                <p>Faça parte do Clube</p>
+            </div>            
+            <p>Ganhe desconto exclusivo</p>
+            <a href="#" class="participar-clube">Quero participar do Clube!</a>
+        </div>
+
+        <dialog id="clube">
+            <h1>FAÇA PARTE DO CLUBE!</h1>
+            <p>Página em construção.</p>
+            <button id="fechar-modal">Fechar</button>
+        </dialog>
+    </header>
+
+    <div class="linha-amarela"></div>
+
+    <nav class="nav-mobile">
+        <a href="index.html">HOME</a>
+        <a href="servicos.html">NOSSOS SERVIÇOS</a>
+        <a href="formulario-orcamento.html" class="wayfinding">SOLICITE UM ORÇAMENTO</a>
+    </nav>
+
+    <main>
+
+
+        <form method="get" action="formulario-enviado.html" class="formulario">
+            <fieldset>
+                <legend>Seus Dados</legend>
+                <label for="nome">nome: <span>*</span>
+                    <input type="text" name="nome" id="nome" required>
+                </label>
+
+                <label for="email">e-mail: <span>*</span>
+                    <input type="email" name="email" id="email" required>
+                </label>
+
+                <label for="cidade">cidade / estado: <span>*</span>
+                    <input type="text" name="cidade" id="cidade" required>
+                </label>
+
+                <label for="tel">whatsapp:
+                    <input type="tel" name="tel" id="tel">
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Serviço (uma ou mais opções:) <span>*</span></legend>                
+                <div class="checkbox-container">
+                    <label for="adesivo" class="text-checkbox">
+                        <input type="checkbox" name="adesivo" value="sim" id="adesivo"> adesivo personalizado
+                    </label>
+                    <label for="banner" class="text-checkbox">
+                        <input type="checkbox" name="banner" value="sim" id="banner"> banner
+                    </label>
+                    <label for="envelopamento" class="text-checkbox">
+                        <input type="checkbox" name="envelopamento" value="sim" id="envelopamento"> envelopamento <span>(carro, geladeira, móveis, etc...)</span>
+                    </label>
+                    <label for="fachada" class="text-checkbox">
+                        <input type="checkbox" name="fachada" value="sim" id="fachada"> fachada
+                    </label>                    
+                    <label for="faixa" class="text-checkbox">
+                        <input type="checkbox" name="faixa" value="sim" id="faixa"> faixa
+                    </label>
+                    <label for="impressao" class="text-checkbox">
+                        <input type="checkbox" name="impressao" value="sim" id="impressao"> impressão digital
+                    </label>
+                    <label for="cartao" class="text-checkbox">
+                        <input type="checkbox" name="cartao" value="sim" id="cartao"> material gráfico <span>(cartões, panfletos, etc...)</span>
+                    </label>  
+                    <label for="papeis-parede" class="text-checkbox">
+                        <input type="checkbox" name="papeis-parede" value="sim" id="papeis-parede"> papel de parede
+                    </label>
+                    <label for="placa" class="text-checkbox">
+                        <input type="checkbox" name="placa" value="sim" id="placa"> placa
+                    </label>
+                    <label for="vitrine" class="text-checkbox">
+                        <input type="checkbox" name="vitrines" value="sim" id="vitrine"> vitrine
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Saída do Material: <span>*</span></legend>
+                <label for="selecinar-servicos">Forma de entrega:</label>
+                <select id="selecinar-servicos" name="servicos" required>
+                    <option value="" disabled selected>Selecione forma de entrega...</option>
+                    <option value="retirada">Retirada no local</option>
+                    <option value="entrega">Entrega no endereço</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Comprovante de Pagamento: *</legend>                              
+                    <label><input type="radio" name="pagamento" value="nota-fiscal" required> Nota Fiscal</label>
+                    <label><input type="radio" name="pagamento" value="recibo" required> Recibo</label>                
+            </fieldset>        
+            
+            <div class="submit">
+                <input type="submit" value="FAZER MINHA SOLICITAÇÃO">
+            </div>            
+        </form>
+    </main>
+
+    <footer></footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gui Design - Nossos Serviços</title>
+    <meta name="description" content="Comunicação visual em geral. Decoração e propaganda totalmente personalizada. Envelopamento de móveis, geladeiras, papéis de parede, placas, faixas, banners, adesivos. Material gráfico em geral, panfletos, cartões de visita, recibos, receituários">
+    <meta name="author" content="Guilherme Fagundes Saraiva">
+    <link rel="stylesheet" href="estilos/gui-design-servicos.css">
+    <script src="scripts/guidesign.js" defer></script>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">    
+</head>
+<body>
+    <header>
+        <img src="imagens/logo.svg" alt="logotipo GuiDesign">
+        <button id="hamb" aria-label="abrir menu" aria-expanded="false"></button>
+
+        <nav class="nav-desktop">
+            <a href="index.html">Home</a>
+            <a href="#">######</a>
+            <a href="servicos.html" class="wayfinding">Serviços</a>            
+            <a href="formulario-orcamento.html">Orçamento</a>
+            <a href="#">######</a>
+            <a href="#">######</a>            
+        </nav>
+
+        <div class="clube-desktop">
+            <div class="presente">
+                <img src="imagens/icon-presente.png" alt="imagem presente">
+                <p>Faça parte do Clube</p>
+            </div>            
+            <p>Ganhe desconto exclusivo</p>
+            <a href="#" class="participar-clube">Quero participar do Clube!</a>
+        </div>
+
+        <dialog id="clube">
+            <h1>FAÇA PARTE DO CLUBE!</h1>
+            <p>Página em construção.</p>
+            <button id="fechar-modal">Fechar</button>
+        </dialog>
+    </header>
+    
+    <div class="linha-amarela"></div>
+    
+    <nav class="nav-mobile">
+        <a href="index.html">HOME</a>
+        <a href="servicos.html" class="wayfinding">NOSSOS SERVIÇOS</a>
+        <a href="formulario-orcamento.html">SOLICITE UM ORÇAMENTO</a>
+    </nav>
+
+    <main>
+        <h1>CONFIRA ALGUNS DE NOSSOS TRABALHOS</h1>
+        <div class="container-cards"></div>
+    </main>
+    <footer>
+        <p>&copy; <span id="anoAtual"></span> &#10070; Guilherme F. Saraiva &#10070; São Paulo, Brasil</p>
+        <p id="ultimaMoficacao"></p>
+    </footer>
+</body>
+</html>
